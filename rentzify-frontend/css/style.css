@@ -1,0 +1,228 @@
+/* General body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #f5f7fa, #c3cfe2);
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #1a1a1a;
+    margin-top: 30px;
+}
+
+/* Buttons */
+button {
+    background-color: #4caf50;
+    color: white;
+    padding: 12px 24px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Account display */
+#account {
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* Output box */
+pre#output {
+    background-color: #eef2f3;
+    border: 1px solid #ccc;
+    padding: 12px;
+    border-radius: 8px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+/* Form and action container */
+.actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+/* Input fields (if any added later) */
+input[type="text"], input[type="number"], input[type="date"] {
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 250px;
+    font-size: 14px;
+}
+
+/* Section spacing */
+section {
+    margin-bottom: 30px;
+}
+
+/* Event messages styling (optional) */
+.event-message {
+    margin-top: 10px;
+    color: #0066cc;
+    font-style: italic;
+}
+/* General body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #f5f7fa, #c3cfe2);
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #1a1a1a;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+h2 {
+    color: #1a1a1a;
+    margin-top: 25px;
+    font-size: 1.8em;
+    border-bottom: 2px solid #4caf50;
+    padding-bottom: 5px;
+}
+
+/* Buttons */
+button {
+    background-color: #4caf50;
+    color: white;
+    padding: 12px 24px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Distinct action colors */
+button.action {
+    background-color: #007bff;
+}
+
+button.action:hover {
+    background-color: #0056b3;
+}
+
+button.dispute {
+    background-color: #dc3545;
+}
+
+button.dispute:hover {
+    background-color: #a71d2a;
+}
+
+button.connect {
+    background-color: #28a745;
+}
+
+button.connect:hover {
+    background-color: #1e7e34;
+}
+
+/* Account display */
+#account {
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: center;
+    font-size: 1.1em;
+}
+
+/* Output box */
+pre#output {
+    background-color: #eef2f3;
+    border: 1px solid #ccc;
+    padding: 12px;
+    border-radius: 8px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+/* Form and section container */
+.status {
+    background-color: #ffffffcc;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-bottom: 25px;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="number"],
+input[type="datetime-local"] {
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 250px;
+    font-size: 14px;
+}
+
+/* Table styling for signatories */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Event messages styling */
+.event-message {
+    margin-top: 10px;
+    color: #0066cc;
+    font-style: italic;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+    input[type="text"],
+    input[type="number"],
+    input[type="datetime-local"] {
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+        font-size: 1em;
+    }
+}

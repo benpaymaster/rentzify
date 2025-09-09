@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Rent Escrow DApp</title>
+
+  <!-- Polkadot.js API & Extension -->
+  <script src="https://unpkg.com/@polkadot/api@latest/polkadot-api.min.js"></script>
+  <script src="https://unpkg.com/@polkadot/extension-dapp@latest/index.js"></script>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Rent Escrow DApp</h1>
+
+  <button id="connect" class="connect">Connect Wallet</button>
+  <p id="account"></p>
+
+  <div class="status">
+    <h2>Deposit Payment</h2>
+    <input type="number" id="depositAmount" placeholder="Enter deposit amount" />
+    <button id="payDepositBtn" class="action">Pay Deposit</button>
+  </div>
+
+  <div class="status">
+    <h2>Signatories</h2>
+    <p>Renter Signatories (3): 
+      <input id="renterSign1" placeholder="Account ID" /> 
+      <input id="renterSign2" placeholder="Account ID" /> 
+      <input id="renterSign3" placeholder="Account ID" />
+    </p>
+    <p>Landlord Signatories (3): 
+      <input id="landlordSign1" placeholder="Account ID" /> 
+      <input id="landlordSign2" placeholder="Account ID" /> 
+      <input id="landlordSign3" placeholder="Account ID" />
+    </p>
+    <button id="setSignatoriesBtn" class="action">Set Signatories</button>
+  </div>
+
+  <div class="status">
+    <h2>Tenancy Dates</h2>
+    <input type="datetime-local" id="tenancyStart" /> to 
+    <input type="datetime-local" id="tenancyEnd" />
+    <button id="setTenancyBtn" class="action">Set Tenancy</button>
+  </div>
+
+  <div class="status">
+    <h2>Actions</h2>
+    <button id="approveBtn" class="action">Approve Release</button>
+    <button id="raiseDisputeBtn" class="dispute">Raise Dispute</button>
+    <button id="autoReleaseBtn" class="action">Auto Release</button>
+  </div>
+
+  <div class="status">
+    <h2>Current Status</h2>
+    <p>Deposit: <span id="deposit">0</span></p>
+    <p>Locked: <span id="locked">false</span></p>
+    <p>Approvals Count: <span id="approvals">0</span></p>
+    <p>Dispute Raised: <span id="dispute">false</span></p>
+    <h3>Signatories Approval</h3>
+    <table>
+      <thead>
+        <tr><th>Signatory</th><th>Approved</th></tr>
+      </thead>
+      <tbody id="signatoriesTable"></tbody>
+    </table>
+  </div>
+
+  <pre id="output"></pre>
+
+  <!-- External JS -->
+  <script src="js/app.js"></script>
+</body>
+</html>
