@@ -2,7 +2,7 @@
 const fs = require('fs');
 
 const readmeContent = `
-# RENTZIFY – Decentralized Rent Escrow (ink! Smart Contract)
+# ULTRARENTZ – Decentralized Rent Escrow (ink! Smart Contract)
 
 **One-line description:** Transparent, secure, and automated rent deposit management on the Polkadot/Substrate ecosystem.
 
@@ -10,7 +10,7 @@ const readmeContent = `
 
 ## 📖 Overview
 
-RENTZIFY is a decentralized rent deposit escrow system built using **ink! smart contracts** on Substrate/Polkadot.  
+ULTRARENTZ is a decentralized rent deposit escrow system built using **ink! smart contracts** on Substrate/Polkadot.  
 It allows renters and landlords to manage rental deposits **trustlessly**, with **multisig approvals** and **DAO-based dispute resolution**, ensuring fairness and transparency.
 
 **Tech Stack:** Rust, ink!, Substrate, Polkadot, cargo-contract  
